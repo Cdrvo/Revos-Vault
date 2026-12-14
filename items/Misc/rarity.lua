@@ -26,3 +26,10 @@ SMODS.Rarity({
     key = "curse",
     badge_colour = HEX("374244"),
 })
+
+
+SMODS.Rarity({
+	key = "unvaulted",
+	badge_colour = SMODS.Gradients["crv_unvaulted"],
+	pools = {},
+})

@@ -20,7 +20,9 @@ function loc_colour(_c, _default)
 	end
 	local loc = G.ARGS.LOC_COLOURS
 	loc.crv_polychrome = SMODS.Gradients["crv_polychrome"]
-	loc.crv_banana = SMODS.Gradients["crv_banana"]
+    loc.crv_banana = SMODS.Gradients["crv_banana"]
+    loc.crv_deep_red = HEX("77211c")
+	loc.crv_light_purple = HEX("8c58e8")
 	return loc_old(_c, _default)
 end
 
@@ -49,6 +51,15 @@ SMODS.Gradient({
 	colours = {
 		HEX("c80000"),
 		HEX("bb008e"),
+	},
+	cycle = 3,
+})
+
+SMODS.Gradient({
+	key = "crv_unvaulted",
+	colours = {
+		HEX("2b184c"),
+		HEX("9b6eeb"),
 	},
 	cycle = 3,
 })

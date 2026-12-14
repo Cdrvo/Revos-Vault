@@ -12,6 +12,9 @@ SMODS.Consumable({
     set = "crv_Skarot",
     cost = 2,
     atlas = "revo_skarots",
+    crv_credits = {
+        art = {"mr.cr33ps"}
+    },
     pos = { x = 0, y = 0 },
     loc_vars = function(self, info_queue, card)
         local fool_c = G.GAME.crv_second_last_tarot_planet and G.P_CENTERS[G.GAME.crv_second_last_tarot_planet] or nil
@@ -75,6 +78,9 @@ SMODS.Consumable({
     set = "crv_Skarot",
     cost = 2,
     atlas = "revo_skarots",
+    crv_credits = {
+        art = {"mr.cr33ps"}
+    },
 
     pos = {
         x = 1,
@@ -123,6 +129,9 @@ SMODS.Consumable({
     set = "crv_Skarot",
     cost = 2,
     atlas = "revo_skarots",
+    crv_credits = {
+        art = {"mr.cr33ps"}
+    },
     pos = {
         x = 2,
         y = 0,
@@ -152,6 +161,9 @@ SMODS.Consumable({
     set = "crv_Skarot",
     cost = 2,
     atlas = "revo_skarots",
+    crv_credits = {
+        art = {"mr.cr33ps"}
+    },
 
     pos = {
         x = 3,
@@ -194,6 +206,9 @@ SMODS.Consumable({
     set = "crv_Skarot",
     cost = 2,
     atlas = "revo_skarots",
+    crv_credits = {
+        art = {"mr.cr33ps"}
+    },
 
     pos = {
         x = 4,
@@ -231,6 +246,9 @@ SMODS.Consumable({
     set = "crv_Skarot",
     cost = 2,
     atlas = "revo_skarots",
+    crv_credits = {
+        art = {"mr.cr33ps"}
+    },
 
     pos = {
         x = 5,
@@ -273,6 +291,9 @@ SMODS.Consumable({
     set = "crv_Skarot",
     cost = 2,
     atlas = "revo_skarots",
+    crv_credits = {
+        art = {"mr.cr33ps"}
+    },
     pos = {
         x = 6,
         y = 0,
@@ -306,6 +327,9 @@ SMODS.Consumable({
     set = "crv_Skarot",
     cost = 2,
     atlas = "revo_skarots",
+    crv_credits = {
+        art = {"mr.cr33ps"}
+    },
     pos = {
         x = 7,
         y = 0,
@@ -346,6 +370,9 @@ SMODS.Consumable({
     set = "crv_Skarot",
     cost = 2,
     atlas = "revo_skarots",
+    crv_credits = {
+        art = {"mr.cr33ps"}
+    },
     pos = {
         x = 8,
         y = 0,
@@ -386,6 +413,9 @@ SMODS.Consumable({
     set = "crv_Skarot",
     cost = 2,
     atlas = "revo_skarots",
+    crv_credits = {
+        art = {"mr.cr33ps"}
+    },
     pos = {
         x = 9,
         y = 0,
@@ -438,6 +468,9 @@ SMODS.Consumable {
     key = 'sketch_strength',
     set = 'crv_Skarot',
     atlas = "revo_skarots",
+    crv_credits = {
+        art = {"mr.cr33ps"}
+    },
     pos = { x = 1, y = 1 },
     config = { max_highlighted = 2, extra = { decrease = 1 } },
     loc_vars = function(self, info_queue, card)
@@ -466,6 +499,9 @@ SMODS.Consumable {
     key = 'sketch_hanged_man',
     set = 'crv_Skarot',
     atlas = "revo_skarots",
+    crv_credits = {
+        art = {"mr.cr33ps"}
+    },
     pos = { x = 2, y = 1 },
     use = function(self, card, area, copier)
         play_sound('tarot1', 0.85, 0.6)
@@ -488,6 +524,9 @@ SMODS.Consumable {
     key = 'sketch_death',
     set = 'crv_Skarot',
     atlas = "revo_skarots",
+    crv_credits = {
+        art = {"mr.cr33ps"}
+    },
     pos = { x = 3, y = 1 },
     config = { max_highlighted = 2, min_highlighted = 2 },
     loc_vars = function(self, info_queue, card)
@@ -570,6 +609,9 @@ SMODS.Consumable {
     key = 'sketch_temperance',
     set = 'crv_Skarot',
     atlas = "revo_skarots",
+    crv_credits = {
+        art = {"mr.cr33ps"}
+    },
     pos = { x = 4, y = 1 },
     config = { extra = { max = 30 } },
     loc_vars = function(self, info_queue, card)
@@ -601,6 +643,9 @@ SMODS.Consumable({
     set = "crv_Skarot",
     cost = 2,
     atlas = "revo_skarots",
+    crv_credits = {
+        art = {"mr.cr33ps"}
+    },
 
     pos = {
         x = 5,
@@ -643,6 +688,9 @@ SMODS.Consumable({
     set = "crv_Skarot",
     cost = 2,
     atlas = "revo_skarots",
+    crv_credits = {
+        art = {"mr.cr33ps"}
+    },
 
     pos = {
         x = 6,
@@ -685,6 +733,9 @@ SMODS.Consumable({
     set = "crv_Skarot",
     cost = 2,
     atlas = "revo_skarots",
+    crv_credits = {
+        art = {"mr.cr33ps"}
+    },
 
     pos = {
         x = 7,
@@ -718,6 +769,9 @@ SMODS.Consumable({
     set = "crv_Skarot",
     cost = 2,
     atlas = "revo_skarots",
+    crv_credits = {
+        art = {"mr.cr33ps"}
+    },
 
     pos = {
         x = 8,
@@ -753,6 +807,9 @@ SMODS.Consumable({
     set = "crv_Skarot",
     cost = 2,
     atlas = "revo_skarots",
+    crv_credits = {
+        art = {"mr.cr33ps"}
+    },
 
     pos = {
         x = 9,
@@ -787,6 +844,9 @@ SMODS.Consumable {
     key = 'sketch_judgement',
     set = 'crv_Skarot',
     atlas = "revo_skarots",
+    crv_credits = {
+        art = {"mr.cr33ps"}
+    },
     pos = { x = 0, y = 2 },
     use = function(self, card, area, copier)
         play_sound('tarot1', 0.85, 0.6)
@@ -814,6 +874,9 @@ SMODS.Consumable({
     set = "crv_Skarot",
     cost = 2,
     atlas = "revo_skarots",
+    crv_credits = {
+        art = {"mr.cr33ps"}
+    },
 
     pos = {
         x = 1,

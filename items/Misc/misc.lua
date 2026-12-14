@@ -192,6 +192,27 @@ SMODS.Atlas({
     px = 71,
     py = 95
 })
+
+SMODS.Atlas({
+    key = "revo_unvaulteds",
+    path = "unvaulteds.png",
+    px = 71,
+    py = 95
+})
+
+SMODS.Atlas({
+    key = "revo_boon_packs",
+    path = "boon_packs.png",
+    px = 55,
+    py = 57
+})
+
+SMODS.Atlas({
+    key = "revo_boons",
+    path = "boons.png",
+    px = 42,
+    py = 42
+})
 -- sounds
 
 SMODS.Sound({
@@ -222,6 +243,9 @@ SMODS.Attribute({
 	key = "scrap",
 })
 
+SMODS.Attribute({
+    key = "crv_upgraded_enhancement"
+})
 -- object types
 
 SMODS.ObjectType({

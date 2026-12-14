@@ -198,12 +198,12 @@ function RevosVault.FUNCS.find_enhancement(check, compare) --idk
     return ret
 end
 
-function RevosVault.FUNCS.highlight(area, amount)
+function RevosVault.FUNCS.highlight(area, amount, exact)
     if not area then
         return
     end
     if area and area.highlighted then
-        if #area.highlighted > (amount or 0) then
+        if (#area.highlighted > (amount or 0) and not exact) or (exact and #area.highlighted==amount) then
             return true, area.highlighted
         end
     end
@@ -478,7 +478,46 @@ function RVF.table_merge(_table, table_2)
     return merged_table
 end
 
+RVF.display = function()
+    RVF.hide_shop()
+    G.hand.states.visible = false
+end
+
+RVF.revert = function()
+    RVF.show_shop()
+    G.hand.states.visible = true
+end
+
+
+RVF.check_unvaultability = function(card)
+    if not card then return end
+    for k, v in pairs(G.P_JOKER_RARITY_POOLS.crv_unvaulted) do
+        if card.config.center.key == v.crv_original then
+            return v.key
+        end
+    end
+end
+
+RevosVault.FUNCS.check_upgrade_enhancement = function(card)
+    for k,v in pairs(SMODS.get_attribute_pool("crv_upgraded_enhancement")) do
+        if SMODS.has_enhancement(card, G.P_CENTERS[v].crv_from) then
+            return true, v
+        end
+    end
+end
+
+RevosVault.FUNCS.upgrade_enhancement = function(card)
+    local bool, center = RVF.check_upgrade_enhancement(card)
+
+    if bool and center then
+        center = G.P_CENTERS[center]
+        card:set_ability(center)
+    end
+end
+
 -- the special function
+
+
 
 RVF.printer_create = function(card, make)
     local the_key, ccard, context = nil, nil, false

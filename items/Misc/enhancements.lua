@@ -89,10 +89,12 @@ SMODS.Enhancement({
 SMODS.Enhancement({
 	key = "reinforced_glass",
 	atlas = "revo_enhancements",
-	pos = { x = 0, y = 2 },
+    pos = { x = 0, y = 2 },
+	crv_from = "m_glass",
 	attributes = {
 		"xmult",
-		"chance",
+        "chance",
+		"crv_upgraded_enhancement"
 	},
 	config = { extra = { xmult = 3, odds = 6 } },
 	loc_vars = function(self, info_queue, card)
@@ -120,11 +122,13 @@ SMODS.Enhancement({
 })
 
 SMODS.Enhancement({
-	key = "diamond",
+    key = "diamond",
+	crv_from = "m_steel",
 	atlas = "revo_enhancements",
 	pos = { x = 1, y = 2 },
 	attributes = {
-		"xmult",
+        "xmult",
+		"crv_upgraded_enhancement"
 	},
 	config = { h_x_mult = 3 },
 	loc_vars = function(self, info_queue, card)
@@ -136,11 +140,13 @@ SMODS.Enhancement({
 })
 
 SMODS.Enhancement({
-	key = "rhodium",
+    key = "rhodium",
+	crv_from = "m_gold",
 	atlas = "revo_enhancements",
 	pos = { x = 2, y = 2 },
 	attributes = {
-		"economy",
+        "economy",
+		"crv_upgraded_enhancement"
 	},
 	config = { h_dollars = 6 },
 	loc_vars = function(self, info_queue, card)
@@ -152,11 +158,13 @@ SMODS.Enhancement({
 })
 
 SMODS.Enhancement({
-	key = "xmult",
+    key = "xmult",
+	crv_from = "m_mult",
 	atlas = "revo_enhancements",
 	pos = { x = 3, y = 2 },
 	attributes = {
-		"economy",
+        "economy",
+		"crv_upgraded_enhancement"
 	},
 	config = { xmult = 1.5 },
 	loc_vars = function(self, info_queue, card)
@@ -168,13 +176,15 @@ SMODS.Enhancement({
 })
 
 SMODS.Enhancement({
-	key = "blessed",
+    key = "blessed",
+    crv_from = "m_lucky",
 	atlas = "revo_enhancements",
 	pos = { x = 4, y = 2 },
 	attributes = {
 		"xmult",
 		"economy",
-		"chance",
+        "chance",
+		"crv_upgraded_enhancement"
 	},
 	config = { extra = { odds = 4, odds2 = 10, xmult = 2, dollars = 30 } },
 	loc_vars = function(self, info_queue, card)
@@ -198,10 +208,12 @@ SMODS.Enhancement({
 
 SMODS.Enhancement({
 	key = "boosted",
-	atlas = "revo_enhancements",
+    atlas = "revo_enhancements",
+	crv_from = "m_bonus",
 	pos = { x = 5, y = 2 },
 	attributes = {
-		"xmult",
+        "chips",
+		"crv_upgraded_enhancement"
 	},
 	config = { bonus = 80 },
 	loc_vars = function(self, info_queue, card)

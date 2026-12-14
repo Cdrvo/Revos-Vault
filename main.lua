@@ -124,7 +124,7 @@ end
 
 SMODS.current_mod.reset_game_globals = function(run_start)
     if run_start then
-        --
+        G.GAME.current_round.crv_perma_free_rerolls = 0
     end
 
     RVF.reset_suit_jokers("crv_rainbow_octopus_suit")

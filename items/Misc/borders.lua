@@ -291,10 +291,10 @@ RevosVault.MISC.Border {
             local effects = {
                 repetitions = 0
             }
-            if SMODS.pseudorandom_probability(card, "luck_border_seed", 1, cae.odds) and context.main_scoring and context.cardarea == G.play then
+            if SMODS.pseudorandom_probability(card, "luck_border_seed", 1, cae.odds) then
                 effects["mult"] = cae.mult
             end
-            if SMODS.pseudorandom_probability(card, "luck_border_seed", 1, cae.odds2) and context.main_scoring and context.cardarea == G.play then
+            if SMODS.pseudorandom_probability(card, "luck_border_seed", 1, cae.odds2) then
                 effects["dollars"] = cae.dollars
             end
             SMODS.calculate_effect(effects, card)

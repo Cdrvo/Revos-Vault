@@ -7,7 +7,7 @@ return {
                     "{C:mult}Mult{} is added to",
                     "{C:chips}Chips{} instead of muliplying.",
                     "Multiply score with {C:money}dollars{}",
-                    "{C:inactive}[(Chips+Mult)xDollars]",
+                    "{element:1}",
                 },
             },
             b_crv_printer_deck = {
@@ -194,13 +194,13 @@ return {
                 },
             },
             m_crv_celestial = {
-				name = "Celestial",
-				text = {
-					"Gives the {C:attention}most played hand's{}",
-					"{C:chips}Chips{} and {C:mult}Mult{}",
-					"{C:inactive}(#1#, {C:chips}+#2#{C:inactive} Chips, {C:mult}+#3#{C:inactive} Mult)"
-				}
-			},
+                name = "Celestial",
+                text = {
+                    "Gives the {C:attention}most played hand's{}",
+                    "{C:chips}Chips{} and {C:mult}Mult{}",
+                    "{C:inactive}(#1#, {C:chips}+#2#{C:inactive} Chips, {C:mult}+#3#{C:inactive} Mult)"
+                }
+            },
         },
         Joker = {
             -- Common
@@ -1502,7 +1502,73 @@ return {
                 }
             },
 
+            -- Unvaulteds
 
+            j_crv_unvaulted_joker = {
+                name = { "{s:0.9,C:purple,E:1}Unvaulted", "Joker" },
+                text = {
+                    "{X:purple,C:white}X#1#{} Score"
+                }
+            },
+            j_crv_unvaulted_chaos = {
+                name = { "{s:0.9,C:purple,E:1}Unvaulted", "Chaos the Clown" },
+                text = {
+                    "All of shop is {E:1,C:green}free",
+                }
+            },
+            j_crv_unvaulted_jolly_joker = {
+                name = { "{s:0.9,C:purple,E:1}Unvaulted", "Jolly Joker" },
+                text = {
+                    "If played hand contains",
+                    "a {C:attention}Pair{}",
+                    "scored cards give",
+                    "{X:mult,C:white}X#1#{} Mult"
+                }
+            },
+            j_crv_unvaulted_zany_joker = {
+                name = { "{s:0.9,C:purple,E:1}Unvaulted", "Zany Joker" },
+                text = {
+                    "If played hand contains",
+                    "a {C:attention}Three of a Kind{}",
+                    "scored cards give",
+                    "{X:mult,C:white}X#1#{} Mult"
+                }
+            },
+            j_crv_unvaulted_mad_joker = {
+                name = { "{s:0.9,C:purple,E:1}Unvaulted", "Mad Joker" },
+                text = {
+                    "If played hand contains",
+                    "a {C:attention}Two Pair{}",
+                    "scored cards give",
+                    "{X:mult,C:white}X#1#{} Mult"
+                }
+            },
+            j_crv_unvaulted_crazy_joker = {
+                name = { "{s:0.9,C:purple,E:1}Unvaulted", "Crazy Joker" },
+                text = {
+                    "If played hand contains",
+                    "a {C:attention}Straight{}",
+                    "scored cards give",
+                    "{X:mult,C:white}X#1#{} Mult"
+                }
+            },
+            j_crv_unvaulted_drool_joker = {
+                name = { "{s:0.9,C:purple,E:1}Unvaulted", "Drool Joker" },
+                text = {
+                    "If played hand contains",
+                    "a {C:attention}Flush{}",
+                    "scored cards give",
+                    "{X:mult,C:white}X#1#{} Mult"
+                }
+            },
+            j_crv_unvaulted_half_joker = {
+                name = {"{s:0.9,C:purple,E:1}Unvaulted", "Half Joker"},
+                text = {
+                    "{X:score,C:white}X#1#{} Score per",
+                    "card in scoring",
+                    "below the play limit"
+                }
+            },
 
             -- Other
             j_crv_holybanana = {
@@ -1597,6 +1663,13 @@ return {
                     "{C:attention}#2#{C:purple} Rune{} cards",
                 },
             },
+            p_crv_boon_pack = {
+                name = "Boon Pack",
+                text = {
+                    "Choose {C:attention}#1#{} of up to",
+                    "{C:attention}#2#{C:gold} Boon{} cards",
+                },
+            }
         },
         Planet = {
             c_crv_smertrios = {
@@ -1629,9 +1702,26 @@ return {
             c_crv_shattered_soul = {
                 name = "Shattered Soul",
                 text = {
-                    "I forgot the ability",
-                    "its either spawna a curse",
-                    "or a mythical joker"
+                    "{C:green}#1# in #2#{} chance to",
+                    "create a {C:crv_mythical,E:1}Mythical{} Joker",
+                    "creates a {C:crv_deep_red}Curse{} otherwise",
+                    "{C:inactive}(Must have room)"
+                }
+            },
+            c_crv_potential = {
+                name = "Potential",
+                text = {
+                    "If eligible, {C:green}#1# in #2#{} chance",
+                    "to turn a selected {C:attention}Joker{}",
+                    "to its {C:purple}Unvaulted{} variant",
+                    "creates a {C:crv_deep_red}Curse{} otherwise",
+                }
+            },
+            c_crv_purify = {
+                name = "Purify",
+                text = {
+                    "Destroys a selected",
+                    "{C:crv_deep_red}Curse"
                 }
             }
         },
@@ -1662,13 +1752,28 @@ return {
                 },
             },
             c_crv_bottleflip = {
-				name = "Bottleflip",
-				text = {
-					"{C:green}#1# in #2#{} Chance to",
-					"make all jokers",
-					"{C:crv_polychrome}Polychrome{}"
-				}
-			},
+                name = "Bottleflip",
+                text = {
+                    "{C:green}#1# in #2#{} Chance to",
+                    "make all jokers",
+                    "{C:crv_polychrome}Polychrome{}"
+                }
+            },
+            c_crv_prayer = {
+                name = "Prayer",
+                text = {
+                    "{C:green}#1# in #2#{} chance to",
+                    "destroy a selected {C:crv_deep_red}Curse"
+                }
+            },
+            c_crv_mastery = {
+                name = "Mastery",
+                text = {
+                    "Upgrades the {C:dark_edition}Enhancement{}",
+                    "of a selected playing card",
+                    "if eligible"
+                }
+            }
         },
         Voucher = {
             v_crv_cartridge_extension = {
@@ -1783,12 +1888,12 @@ return {
             },
             gem_crv_lapis_lazuli = {
                 name = "Lapis Lazuli",
-				text = {
-					"Next {C:attention}#2#{C:inactive} (#1#){} {C:green}activated{} gems",
-					"lasts for {C:attention}+#3#{}",
-					"extra rounds",
-					"{s:0.8}Lapis Lazuli excluded"
-				},
+                text = {
+                    "Next {C:attention}#2#{C:inactive} (#1#){} {C:green}activated{} gems",
+                    "lasts for {C:attention}+#3#{}",
+                    "extra rounds",
+                    "{s:0.8}Lapis Lazuli excluded"
+                },
             }
         },
 
@@ -2420,6 +2525,82 @@ return {
                 },
             },
         },
+
+        crv_Boons = {
+            c_crv_knowledge_unowned= {
+				name = "Knowledge",
+				text = { "Shows the next {C:attention}#1#{}",
+								"cards in the deck." },
+			},
+			c_crv_knowledge = {
+				name = "Knowledge",
+				text = { "Next {C:attention}#1#{} Cards:" },
+			},
+			c_crv_health = {
+				name = "Health",
+				text = {
+					"{C:attention}Played cards{} are",
+					"undebuffed before scoring"
+				},
+			},
+			c_crv_wealth = {
+				name = "Wealth",
+				text = {
+					"Gain {C:money}$#2#{C:inactive} (#1#){} for each",
+					"defeated blind at end",
+					"of round",
+				},
+			},
+			c_crv_serendipity = {
+				name = "Serendipity",
+				text = {
+					"{C:rare}Rare{} Jokers appear more often",
+				},
+			},
+			c_crv_power = {
+				name = "Power",
+				text = {
+					"{C:green}1 in 50{} chance to create a",
+					"{C:legendary,E:1}Legendary{} Joker when entering a Blind",
+				},
+			},
+			c_crv_resource = {
+				name = "Resource",
+				text = {
+					"{C:red}+#1#{} Discard limit"
+				},
+			},
+			c_crv_respect = {
+				name = "Respect",
+				text = {
+					"{C:common}Common{} Jokers cannot appear",
+				},
+			},
+			c_crv_leadership = {
+				name = "Leadership",
+				text = {
+					"{C:attention}Scored cards{} with the",
+					"same rank as the {C:attention}lefmost{} card",
+					"give {X:chips,C:white}X#1#{} Chips"
+				},
+			},
+			c_crv_opportunity = {
+				name = "Opportunity",
+				text = {
+					"Defeating a {C:attention}Blind{}",
+					"in one hand",
+					"rewards you with its",
+					"{C:attention}Skip Tag{}"
+				},
+			},
+			c_crv_love = {
+				name = "Love",
+				text = {
+					"All cards counts",
+					"as every suit"
+				},
+			},
+        }
     },
     misc = {
         achievement_descriptions = {},
@@ -2453,6 +2634,7 @@ return {
             k_crv_printer = "Printer",
             k_crv_mythical = "Mythical",
             k_crv_curse = "Curse",
+            k_crv_unvaulted = "Unvaulted",
             -- DynaText
             d_select_printer = "Select a Printer",
             -- Text
@@ -2489,9 +2671,13 @@ return {
 
             k_crv_scrap = "Scrap",
             b_crv_scrap_cards = "Scraps",
+
+            k_crv_boons = "Boon",
+            b_crv_boons_cards = "Boons",
             -- Boosters
             k_crv_skarot_pack = "Skarot Pack",
             k_crv_rune_pack = "Rune Pack",
+            k_crv_boon_pack = "Boon Pack"
         },
         high_scores = {},
         labels = {

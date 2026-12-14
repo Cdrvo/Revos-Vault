@@ -1,0 +1,15 @@
+[manifest]
+version = "1.0.0"
+dump_lua = true
+priority = 0
+
+
+[[patches]]
+[patches.pattern]
+target = 'card.lua'
+pattern = '''self.sell_cost_label = self.facing == 'back' and '?' or self.sell_cost'''
+position = 'before'
+payload = '''
+if self.area and G.GAME.crv_free_shop and (self.area.config.type == "shop") then self.cost = 0 end
+'''
+match_indent = true
